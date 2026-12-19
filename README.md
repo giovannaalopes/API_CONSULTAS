@@ -56,14 +56,14 @@ cp .env.example .env
 
 ## 🤖 Uso de IA e Refatoração
 
-**Durante o desenvolvimento deste projeto, utilizei o Gemini como ferramenta de apoio para:**
+### 1. Durante o desenvolvimento deste projeto, utilizei o Gemini como ferramenta de apoio para:
 
-### 1.  Estruturação do roadmap de tarefas e revisão da ordem de execução.
+* **Estruturação do roadmap de tarefas e revisão da ordem de execução.**
 
-### 2. Apoio na configuração inicial do Dockerfile, docker-compose.yml e pipeline .github/workflows/ci.yml.
+* **Apoio na configuração inicial do Dockerfile, docker-compose.yml e pipeline .github/workflows/ci.yml.**
 
-### 3. Esclarecimento de erros de ambiente no Windows (PATH do Poetry, sincronização do poetry.lock no Docker e conexão do Django com PostgreSQL via .env).
+* **Esclarecimento de erros de ambiente no Windows (PATH do Poetry, sincronização do poetry.lock no Docker e conexão do Django com PostgreSQL via .env).**
 
-### 4. Revisão de boas práticas nos Serializers, ViewSets e cobertura de testes com APITestCase.
+* **Revisão de boas práticas nos Serializers, ViewSets e cobertura de testes com APITestCase.**
 
-### 5. Refatorações e cuidados aplicados: Todo código sugerido foi revisado, adaptado para a estrutura real do projeto (API_CONSULTAS / web_project) e testado localmente/via Docker. Nenhuma credencial real, token ou dado pessoal sensível foi enviado nos prompts (em conformidade com a LGPD).
+* **Refatorações e cuidados aplicados: Todo código sugerido foi revisado, adaptado para a estrutura real do projeto (API_CONSULTAS / web_project) e testado localmente/via Docker. Nenhuma credencial real, token ou dado pessoal sensível foi enviado nos prompts (em conformidade com a LGPD).**
