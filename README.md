@@ -51,3 +51,17 @@ Clone o repositório e crie o arquivo `.env` a partir do exemplo:
 
 ```bash
 cp .env.example .env
+
+## 🤖 Uso de IA e Refatoração
+
+**Durante o desenvolvimento deste projeto, utilizei o Gemini como ferramenta de apoio para:**
+
+### 1.  Estruturação do roadmap de tarefas e revisão da ordem de execução.
+
+Apoio na configuração inicial do Dockerfile, docker-compose.yml e pipeline .github/workflows/ci.yml.
+
+Esclarecimento de erros de ambiente no Windows (PATH do Poetry, sincronização do poetry.lock no Docker e conexão do Django com PostgreSQL via .env).
+
+Revisão de boas práticas nos Serializers, ViewSets e cobertura de testes com APITestCase.
+
+Refatorações e cuidados aplicados: Todo código sugerido foi revisado, adaptado para a estrutura real do projeto (API_CONSULTAS / web_project) e testado localmente/via Docker. Nenhuma credencial real, token ou dado pessoal sensível foi enviado nos prompts (em conformidade com a LGPD).
