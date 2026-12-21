@@ -48,12 +48,11 @@ class APIConsultasTestCase(APITestCase):
         self.assertEqual(create_res.status_code, status.HTTP_201_CREATED)
         prof_id = create_res.data["id"]
 
-        # Read / List
         list_res = self.client.get("/api/profissionais/")
         self.assertEqual(list_res.status_code, status.HTTP_200_OK)
         self.assertGreaterEqual(len(list_res.data), 2)
 
-        # Update
+    
         update_res = self.client.patch(
             f"/api/profissionais/{prof_id}/",
             {"profissao": "Cardiologista"},
@@ -62,7 +61,6 @@ class APIConsultasTestCase(APITestCase):
         self.assertEqual(update_res.status_code, status.HTTP_200_OK)
         self.assertEqual(update_res.data["profissao"], "Cardiologista")
 
-        # Delete
         del_res = self.client.delete(f"/api/profissionais/{prof_id}/")
         self.assertEqual(del_res.status_code, status.HTTP_204_NO_CONTENT)
 
@@ -80,7 +78,6 @@ class APIConsultasTestCase(APITestCase):
         self.assertEqual(res.status_code, status.HTTP_400_BAD_REQUEST)
 
     def test_crud_consulta_e_filtro_por_profissional(self):
-        # Create
         payload = {
             "data": self.data_futura.isoformat(),
             "profissional": self.profissional.id,
@@ -97,7 +94,6 @@ class APIConsultasTestCase(APITestCase):
         self.assertEqual(len(filter_res.data), 1)
         self.assertEqual(filter_res.data[0]["profissional"], self.profissional.id)
 
-        # Update
         nova_data = (timezone.now() + timedelta(days=5)).isoformat()
         update_res = self.client.patch(
             f"/api/consultas/{consulta_id}/",
@@ -106,7 +102,6 @@ class APIConsultasTestCase(APITestCase):
         )
         self.assertEqual(update_res.status_code, status.HTTP_200_OK)
 
-        # Delete
         del_res = self.client.delete(f"/api/consultas/{consulta_id}/")
         self.assertEqual(del_res.status_code, status.HTTP_204_NO_CONTENT)
 
