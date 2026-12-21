@@ -1,0 +1,18 @@
+services:
+  web:
+    build:
+      context: .
+    ports:
+      - "${WEB_PORT:-8000}:8000"
+    environment:
+      DJANGO_SECRET_KEY: "${DJANGO_SECRET_KEY:-local-development-only-change-me}"
+      DJANGO_DEBUG: "${DJANGO_DEBUG:-1}"
+      DJANGO_ALLOWED_HOSTS: "${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1}"
+      DJANGO_DB_PATH: /app/data/db.sqlite3
+    volumes:
+      - django_data:/app/data
+    init: true
+    restart: unless-stopped
+
+volumes:
+  django_data:
