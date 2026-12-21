@@ -60,8 +60,6 @@ cp .env.example .env
 
 * **Estruturação do roadmap de tarefas e revisão da ordem de execução.**
 
-* **Apoio na configuração inicial do Dockerfile, docker-compose.yml e pipeline .github/workflows/ci.yml.**
-
 * **Esclarecimento de erros de ambiente no Windows (PATH do Poetry, sincronização do poetry.lock no Docker e conexão do Django com PostgreSQL via .env).**
 
 * **Revisão de boas práticas nos Serializers, ViewSets e cobertura de testes com APITestCase.**
